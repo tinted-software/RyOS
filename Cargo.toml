@@ -1,0 +1,12 @@
+[package]
+name = "ryos-shell"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+brush-builtins = { git = "https://github.com/theoparis/brush", version = "0.1.0" }
+brush-core = { git = "https://github.com/theoparis/brush" }
+brush-interactive = { git = "https://github.com/theoparis/brush",features = ["reedline"] }
+tokio = { version = "1.48.0", features = ["rt-multi-thread", "macros"] }
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
